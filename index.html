@@ -19,11 +19,11 @@
 }
 
 
+
 html, body {
     margin: 0;
     width: 100%;
     min-height: 100%;
-    background: #050510;
 }
 
 body {
@@ -32,61 +32,42 @@ body {
     justify-content: center;
     align-items: center;
     overflow: hidden;
-    position: relative;
     font-family: 'Farnaz', Tahoma, sans-serif;
-    background:
-        radial-gradient(ellipse at center,
-        #17132b 0%,
-        #080812 65%,
-        #020207 100%);
+
+    background: linear-gradient(
+        120deg,
+        #ff004c,
+        #8b00ff,
+        #004cff,
+        #00eaff,
+        #00ff80,
+        #faff00,
+        #ff004c
+    );
+
+    background-size: 500% 500%;
+    animation: rgbBackground 18s ease infinite;
 }
 
-body::before {
-    content: "";
-    position: fixed;
-    width: 75vmin;
-    height: 75vmin;
-    border-radius: 50%;
-    border: 12px solid transparent;
-    border-top-color: #00eaff;
-    border-right-color: #a000ff;
-    border-bottom-color: #ff008c;
-    border-left-color: #00ff88;
-    filter: blur(5px) drop-shadow(0 0 20px #00eaff);
-    box-shadow:
-        0 0 35px #a000ff,
-        inset 0 0 35px #ff008c;
-    animation: rgbRotate 12s linear infinite;
-    z-index: 0;
-}
-
-@keyframes rgbRotate {
-    from { transform: rotate(0deg); filter: hue-rotate(0deg) blur(5px); }
-    to { transform: rotate(360deg); filter: hue-rotate(360deg) blur(5px); }
+@keyframes rgbBackground {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
 }
 
 h1 {
-    position: relative;
-    z-index: 1;
     color: white;
-    font-size: clamp(24px, 6vw, 42px);
-    font-weight: normal;
     text-align: center;
-    padding: 20px;
-    text-shadow: 0 0 15px #00eaff;
+    font-size: clamp(24px, 6vw, 42px);
+    font-family: 'Farnaz', Tahoma, sans-serif;
+    text-shadow: 0 0 15px white, 0 0 30px #00eaff;
+    z-index: 1;
 }
 
-h1 {
-  color: #111;
-  font-size: clamp(24px, 6vw, 42px);
-  font-weight: normal;
-  text-align: center;
-  padding: 20px;
-}
 </style>
   <meta name="google-site-verification" content="bG8dstEPqfcSAydKLU5HCI-eTfms0VAhjMWi5CB6Umc" />
 </head>
 <body>
-<h1>به سایت زادهوش خوش آمدید</h1>
+<h1>به سایت آقا امیرعلی زادهوش خوش آمدید</h1>
 </body>
 </html>
